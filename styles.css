@@ -1,0 +1,647 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: "Smash";
+  src: url("font/super_smash_4_1_by_pokemon_diamond-d7zxu6d.ttf");
+}
+
+h1 {
+  font-family: "Smash";
+  text-align: center;
+  margin-top: 20px;
+  position: relative;
+  z-index: 10; /* pour qu'il soit au-dessus du champ de bataille si besoin */
+}
+
+.champdebataille {
+  position: relative;
+  margin: 0 auto;
+  width: 1000px;
+  height: 1000px;
+}
+
+/* L'image du champ de bataille au centre */
+.champdebataille .fond {
+  position: absolute;
+  height: 100%;
+  width: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+#Sora,
+#Astarion,
+#Connor,
+#Lucy {
+  position: absolute;
+  height: 100px;
+  z-index: 2;
+  transition: transform 0.3s ease;
+}
+#Sora:hover,
+#Astarion:hover,
+#Connor:hover,
+#Lucy:hover {
+  transform: scale(1.3);
+}
+
+#Sora {
+  top: 450px;
+  left: 220px;
+}
+
+#Astarion {
+  top: 460px;
+  right: 230px;
+}
+
+#Connor {
+  top: 315px;
+  right: 5px;
+}
+
+#Lucy {
+  top: 315px;
+}
+
+@font-face {
+  font-family: "Carolingia";
+  src: url("fonts/carolingia.ttf");
+}
+
+.bg3banniere {
+    background-image: url(images/fondbg3.jpg);
+    background-size: cover;
+    background-position: center;
+   
+    height: 100vh;
+    width: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.header-topbg3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    padding: 10px 0;
+}
+
+.navigationbg3 a { 
+    color: rgb(179, 142, 93);
+    font-family: 'Carolingia';
+    font-size: 80px;
+    text-decoration: none;
+    margin: 0 20px;
+    transition: color 0.3s;
+}
+.navigationbg3 {
+    display: flex;
+    gap: 50px;
+}
+
+
+.bg3logo {
+    height: 20vh;
+}
+
+p {
+    color: white;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.texte-centrebg3, .ombrecoeur {
+    
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px 40px;
+    border-radius: 10px;
+    
+    font-size: 32px;
+    color: white;
+    text-align: center;
+    max-width: 70%;
+    font-family: 'Carolingia';
+    letter-spacing: 2px;
+}
+
+footer {
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: white;
+    margin-top: 40px;
+}
+
+.conteneur-textesbg3 {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    align-items: center;
+    margin-top: 150px;
+    margin-bottom: 100px;
+    width: 100%;
+}
+
+.texte-boxbg3 {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 35px 50px;        
+    border-radius: 12px;
+    max-width: 700px;
+    width: 80%;
+    color: white;
+    text-align: center;
+    font-family: 'Carolingia';
+    font-size: 42px;            
+    letter-spacing: 2px;
+    line-height: 1.6;      
+    backdrop-filter: blur(4px);
+}
+
+.page-personnagesbg3 .conteneur-textesbg3 {
+    margin-top: 150px;
+    gap: 60px;
+}
+
+.page-personnagesbg3 .texte-boxbg3 {
+    font-size: 32px; 
+    max-width: 800px; 
+    padding: 30px 60px;
+}
+
+.page-fondbg3 {
+    background-image: url(images/fondbg3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    width: 100%; 
+}
+
+.bg3banniere {
+    background-image: none;
+    height: auto; 
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    padding-top: 10px;
+}
+
+
+@font-face {
+  font-family: "Quicksand";
+  src: url("fonts/Quicksand_Book.otf");
+}
+
+@font-face {
+    font-family: "Gollie";
+    src: url("fonts/Gollie.ttf");
+}
+
+.dbhbanniere {
+    background-image: url(images/fond_dbh.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.header-topdbh {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    padding: 10px 0;
+}
+
+.navigationdbh a { 
+    color:blue;
+    font-family: 'Gollie';
+    font-size: 60px;
+    text-decoration: none;
+    margin: 0 20px;
+    transition: color 0.3s;
+}
+.navigationdbh {
+    display: flex;
+    gap: 50px;
+}
+
+
+.dbhlogo {
+    height: 10vh;
+}
+
+p {
+    color: white;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+footer {
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: white;
+    margin-top: 40px;
+}
+
+.conteneur-textesdbh {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    align-items: center;
+    margin-top: 150px;
+    margin-bottom: 100px;
+    width: 100%;
+}
+
+.texte-boxdbh {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 35px 50px;        
+    border-radius: 12px;
+    max-width: 700px;
+    width: 80%;
+    color: white;
+    text-align: center;
+    font-family: 'Quicksand';
+    font-size: 42px;            
+    letter-spacing: 2px;
+    line-height: 1.6;      
+    backdrop-filter: blur(4px);
+}
+
+.page-personnagesdbh .conteneur-textesdbh {
+
+    margin-top: 150px;
+    gap: 60px;
+}
+
+.page-personnagesdbh .texte-boxdbh {
+    font-size: 32px; 
+    max-width: 800px; 
+    padding: 30px 60px;
+}
+
+.page-fonddbh {
+    background-image: url(images/fond_dbh.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    width: 100%; 
+}
+
+.dbhbanniere {
+    background-image: none;
+    height: auto; 
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    padding-top: 10px;
+}
+
+.texte-centre {
+    /* SUPPRESSION : top, left, transform. C'est le conteneur-textes qui s'en charge. */
+    
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px 40px;
+    border-radius: 10px;
+    
+    font-size: 32px;
+    color: white;
+    text-align: center;
+    max-width: 70%;
+    font-family: 'Carolingia';
+    letter-spacing: 2px;
+}
+
+@font-face {
+    font-family: 'KH';
+    src: url('fonts/Kingdom_Hearts_Font.ttf');
+}
+
+@font-face {
+    font-family: 'Cyberpunk';
+    src: url("fonts/Cyberpunk-Regular.ttf");
+}
+
+@font-face {
+    font-family: 'ParagrapheCyberpunk';
+    src: url("fonts/Ethnocentric-Regular.otf");
+}
+
+#PageKH {
+    background-color: black;
+    
+}
+
+#PageCyberpunk {
+    background-color: #ecfd18;
+}
+
+#Logo{
+    width: 15%;
+}
+
+.BannièreKH {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-family: 'KH';
+    background-color: #191970;
+    padding-right: 100px;
+    padding-left: 100px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    top: 0;
+    left: 0;
+    width: 90%;
+}
+
+.BannièreCyberpunk {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-family: 'Cyberpunk';
+    background-color: black;
+    padding-right: 100px;
+    padding-left: 100px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    top: 0;
+    left: 0;
+    width: 90%;
+}
+
+.Chronologie {
+    font-size: 50px;
+}
+
+.PersonnagesKH {
+    font-size: 50px;
+}
+
+.PersonnagesCyberpunk {
+    font-size: 50px;
+}
+
+.UniversKH {
+    font-size: 50px;
+}
+
+.UniversCyberpunk {
+    font-size: 50px;
+}
+
+.Edgerunner {
+    font-size: 50px;
+}
+
+#h1KH {
+    font-family: 'KH';
+    color: white;
+    font-size: 100px;
+    text-align: center;
+}
+
+#h1Cyberpunk {
+    font-family: 'Cyberpunk';
+    color: black;
+    font-size: 100px;
+    text-align: center;
+    background-color: #ecfd18;
+}
+
+.Jeux{
+    display: flex;
+    background-color: #191970;
+    height: 50%;
+    width: 100%;
+    top: 500px;
+    align-items: center;
+   flex-direction: row;
+   justify-content: space-around;
+   flex-wrap: wrap;
+}
+
+#Unchained {
+    width: 10%;
+}
+#BBS {
+    width: 12%;
+}
+
+#KH1 {
+    width: 11%;
+}
+
+#CM {
+    width: 11%;
+}
+
+#Days {
+    width: 10%;
+}
+
+#KH2 {
+    width: 10%;
+}
+
+#Coded {
+    width: 10%;
+}
+
+#DDD {
+    width: 10%;
+}
+
+#KH3 {
+    width: 10%;
+}
+
+#MelodyOfMemory{
+    width: 15%;
+}
+
+#Chronologie {
+    width: 98%;
+    height: 30%;
+}
+
+#PersonnagesKH {
+    display: flex;
+    background-color: #191970;
+    height: 50%;
+    width: 100%;
+    top: 1000px;
+    align-items: center;
+   flex-direction: row;
+   flex-wrap: wrap;
+}
+
+#PersonnagesCyberpunk {
+    display: flex;
+    background-color: black;
+    height: 50%;
+    width: 100%;
+    top: 1000px;
+    align-items: center;
+   flex-direction: row;
+   flex-wrap: wrap;
+}
+
+
+#UniversKH {
+    display: flex;
+    background-color: #191970;
+    height: 50%;
+    width: 100%;
+    top: 1000px;
+    align-items: center;
+   flex-direction: row;
+   flex-wrap: wrap;
+}
+
+#UniversCyberpunk {
+    display: flex;
+    background-color: black;
+    height: 50%;
+    width: 100%;
+    top: 1000px;
+    align-items: center;
+   flex-direction: row;
+   flex-wrap: wrap;
+}
+
+#Edgerunner {
+    display: flex;
+    background-color: black;
+    height: 50%;
+    width: 100%;
+    top: 1000px;
+    align-items: center;
+   flex-direction: row;
+   flex-wrap: wrap;
+}
+
+.Sora {
+    padding-left: 44.5%;
+}
+
+#pKH {
+    font-family: 'KH';
+    color: white;
+    font-size: 30px;
+    padding-left: 600px;
+    padding-right: 600px;
+}
+
+#pCyberpunk {
+    font-family: 'ParagrapheCyberpunk';
+    color: white;
+    font-size: 30px;
+    padding-left: 600px;
+    padding-right: 600px;
+}
+
+#Riku {
+    padding-left: 44.5%;
+}
+
+#Kairi {
+    padding-left: 44.5%;
+}
+
+#JohnnySilverhand {
+    padding-left: 44.5%;
+}
+
+#Jackie {
+   padding-left: 44.5%;
+}
+
+#Judy {
+    padding-left: 44.5%;
+}
+
+.RésuméKH {
+    font-family: 'KH';
+    color: white;
+    background-color: #191970;
+    padding-left: 600px;
+}
+
+.RésuméCyberpunk {
+    font-family: 'ParagrapheCyberpunk';
+    color: white;
+    background-color: black;
+    padding-left: 600px;
+}
+
+.SansCoeur {
+    font-family: 'KH';
+    color: white;
+    background-color: #191970;
+    padding-left: 600px;
+}
+
+.Keyblade {
+    font-family: 'KH';
+    color: white;
+    background-color: #191970;
+    padding-left: 600px;
+}
+
+#ulKH {
+    font-family: 'KH';
+    color: white;
+    font-size: 30px;
+    padding-left: 600px;
+    padding-right: 600px;
+}
+
+#ulCyberpunk {
+    font-family: 'ParagrapheCyberpunk';
+    color: white;
+    font-size: 30px;
+    padding-left: 600px;
+    padding-right: 600px;
+}
+
+#h2Cyberpunk {
+    font-family: 'Cyberpunk';
+    color: white;
+    font-size: 100px;
+    text-align: center;
+    background-color: black;
+    padding-left: 600px;
+}
