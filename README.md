@@ -57,3 +57,5 @@ Voici les liens de toutes les images utilisés :
 J'ai (Yannick Lafrenière) utilisé l'IA dans l'unique but de rechercher de l'information sur les jeux dont je parlais (Kingdom Heart et Cyberpunk 2077).. Le logiciel utilisé est ChatGPT.
 
 ##### Lien GitHub
+Voici le lien GitHub pour installer le projet :
+https://github.com/KumaRijin/tp_final_fevre_loanne_lafreniere_yannick
